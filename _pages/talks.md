@@ -10,9 +10,11 @@ img:
 ---
 
 ## upcoming talks
-- 2026.11.10 [Journée du Laboratoire Paul Painlevé](https://www.mathconf.org/jlpp2026), Université de Lille, France
 - 2026.12.09 [Number Theory Seminar](https://number-theory.pages.ist.ac.at/), ISTA, Austria
+
+- 2027.01.22 [Séminaire Géométries de l'ICJ](https://indico.math.cnrs.fr/category/181/), Université Lyon 1, France
 - 2027.04.15 [Deuxième Journée GRAAL](https://math.univ-lille.fr/detail-event/journee-graal-geometrie-representations-algebre-amiens-lille-a-amiens), Université de Picardie Jules Verne, Amiens, France (TBC)
+- 2027.05.21 [Séminaire de théorie des nombres du LMNO](https://ertlvroni.github.io/SeminaireTNGA/seminaire_tnga.htm), Université de Caen, France
 - 2027.06.XX [Workshop : Counting results in geometric Galois theory](https://ahgt.math.cnrs.fr/AHG-year_27-28/Season-A/Workshop-Counting_and_geometric_Galois_theory.html), RIMS Kyoto, Japan. 
 
 --- 
@@ -20,6 +22,7 @@ img:
 ## past talks 
 
 ### 2026 
+- 2026.11.10 [Journée du Laboratoire Paul Painlevé](https://www.mathconf.org/jlpp2026), Université de Lille, France
 - 2026.07.02 Journée de l'équipe AGA, Université de Lille, France 
 - 2026.05.21 [Workshop "Diophantine Geometry over Global Fields" de l'ANR AdAnAr](https://sites.google.com/view/adanar2026/adanar-2026), 18-22 May, 2026 CMLS, École polytechnique, France 
 - 2026.04.28 [Séminaire Théorie des Nombres](https://indico.math.cnrs.fr/event/16143/), Université de Limoges, France
