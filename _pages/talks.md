@@ -24,6 +24,7 @@ img:
 ### 2026 
 - 2026.11.10 [Journée du Laboratoire Paul Painlevé](https://www.mathconf.org/jlpp2026), Université de Lille, France
 - 2026.07.02 Journée de l'équipe AGA, Université de Lille, France 
+- 2026.06.10 [Sixth International Workshop on Zeta Functions in Algebra and Geometry](https://zeta2026.github.io/), University of Galway, Irlande. 
 - 2026.05.21 [Workshop "Diophantine Geometry over Global Fields" de l'ANR AdAnAr](https://sites.google.com/view/adanar2026/adanar-2026), 18-22 May, 2026 CMLS, École polytechnique, France 
 - 2026.04.28 [Séminaire Théorie des Nombres](https://indico.math.cnrs.fr/event/16143/), Université de Limoges, France
 - 2026.03.24 [Research School at CIRM about Cox rings and applications](https://conferences.cirm-math.fr/3488.html) (État de la recherche SMF) 23–27 March, 2026

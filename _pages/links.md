@@ -41,6 +41,7 @@ nav: true
 ## Young researchers
 mental health, expatriation, ... (FR/ENG/...)
 
+- [#JeSuisLéa](https://jesuislea.fr/index.html#temoignages)
 - [Étude sur la précarité financière des doctorants à l'UGA](https://doctorat.univ-grenoble-alpes.fr/actualites-du-doctorat/etude-scientifique-sur-la-precarite-financiere-des-doctorants-uga-1176629.kjsp), par [P. Mercklé](https://www.pacte-grenoble.fr/fr/pierre-merckle) (Pacte) et [P. Bataille](https://www.larac.fr/larac-members/bataille-pierre) (LaRAC), 2022. 
 - [Mental Health in Academia: Shedding light on those who provide support](https://elifesciences.org/articles/64739) by Elsa Loissel 
 - [A recollection of articles](https://elifesciences.org/collections/ad8125f3/mental-health-in-academia), by Elsa Loissel, around mental health in academia 
